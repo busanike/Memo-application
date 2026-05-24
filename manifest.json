@@ -1,0 +1,25 @@
+{
+  "name": "AuraMemo Premium Mobile Application",
+  "short_name": "AuraMemo",
+  "description": "세련되고 신속한 모바일 전용 프리미엄 오프라인 메모장 앱",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#121214",
+  "theme_color": "#121214",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ]
+}
